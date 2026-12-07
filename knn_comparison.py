@@ -32,3 +32,10 @@ prediction3 = model3.predict(new_player)
 print("K = 3:", prediction3[0])
 
 # Results may differ because different K values
+
+# (d) KNN with K = 5
+model5 = KNeighborsClassifier(n_neighbors=5)
+model5.fit(X, y)
+
+prediction5 = model5.predict(new_player)
+print("K = 5:", prediction5[0])
